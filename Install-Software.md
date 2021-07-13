@@ -35,12 +35,58 @@ git push
 
 If you are used to this, feel free to use ```git``` this way! However, most people are not comfortable on a command line, which is why Atlassian made a really neat GUI for ```git``` called ```Sourcetree``` which we will use instead.
 
-### Windows/macOS/Linux
+### Windows
 
 1. Download and run the installer for [Sourcetree](https://www.sourcetreeapp.com/) on your computer
 2. Skip Bitbucket registration
 3. Uncheck Mercurial download (we already have ```git``` installed)
 4. Enter the name and email address you used for ```GitHub```
+5. Open ```Git Bash``` from the Windows start menu, and paste in the following:
+
+```bash
+cd \
+&& cat << EOF > ./.gitmessage.txt
+# Subject line, try to keep under 50 characters
+#
+# Why is this commit necessary?
+#
+# How does this commit fix said problem?
+#
+# Bullet points are fine for extra paragraphs
+# - This is a point
+# - Here's another
+#
+# Address any issues, articles, projects, etc.
+# Resolves: #123
+# See also: #456, #789
+EOF
+git config --global commit.template ./.gitmessage.txt \
+&& exit
+```
+
+### macOS/Linux
+
+1. Download and run the installer for [Sourcetree](https://www.sourcetreeapp.com/) on your computer
+2. Skip Bitbucket registration
+3. Uncheck Mercurial download (we already have ```git``` installed)
+4. Enter the name and email address you used for ```GitHub```
+5. In ```Sourcetree```, go to ```Preferences >> Commit``` and copy/paste the text below into the text box
+
+```plaintext
+# Subject line, try to keep under 50 characters
+#
+# Why is this commit necessary?
+#
+# How does this commit fix said problem?
+#
+# Bullet points are fine for extra paragraphs
+# - This is a point
+# - Here's another
+#
+# Address any issues, articles, projects, etc.
+# Resolves: #123
+# See also: #456, #789
+```
 
 ## WPI Library
 
