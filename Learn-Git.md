@@ -16,4 +16,4 @@ In this section we will learn about Version Control Systems (VCS) and discuss th
 
 By now, you should know the basics of Java programming, and you should have an idea of how to use Git for version control. You should also have a GitHub account and Sourcetree set up on your computer.
 
-Now for the fun part! Head over to the next section [Hello World](https://github.com/JHS-Viking-Robotics/Java-Hello-World/wiki/Learn-Java) to build your own ```Hello-World``` project to drive a robot!
+Now for the fun part! Head over to the next section [Hello World](https://github.com/JHS-Viking-Robotics/Java-Hello-World/wiki/Hello-World) to build your own ```Hello-World``` project to drive a robot!
